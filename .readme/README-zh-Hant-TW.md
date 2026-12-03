@@ -167,7 +167,7 @@ README、CHANGELOG 與 res/raw*/plugin_instruction.md 外掛內說明均由 .pyt
 
 ### 相關連結
 
-- AutoJs6 文件: https://docs.autojs6.com
+- AutoJs6 文件: https://supermonster003.github.io/AutoJs6-Documentation
 - Android 安全檔案分享: https://developer.android.com/training/secure-file-sharing
 
 

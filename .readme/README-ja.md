@@ -167,7 +167,7 @@ README, CHANGELOG, res/raw*/plugin_instruction.md のプラグイン内説明は
 
 ### 関連リンク
 
-- AutoJs6ドキュメント: https://docs.autojs6.com
+- AutoJs6ドキュメント: https://supermonster003.github.io/AutoJs6-Documentation
 - Androidの安全なファイル共有: https://developer.android.com/training/secure-file-sharing
 
 

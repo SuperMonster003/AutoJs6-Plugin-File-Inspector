@@ -167,7 +167,7 @@ required host build: 5268
 
 ### روابط
 
-- وثائق AutoJs6: https://docs.autojs6.com
+- وثائق AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - المشاركة الآمنة للملفات في Android: https://developer.android.com/training/secure-file-sharing
 
 

@@ -167,7 +167,7 @@ Les README, CHANGELOG et instructions intégrées sous res/raw*/plugin_instructi
 
 ### Liens
 
-- Documentation AutoJs6: https://docs.autojs6.com
+- Documentation AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - Partage de fichiers sécurisé Android: https://developer.android.com/training/secure-file-sharing
 
 

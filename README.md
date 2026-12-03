@@ -167,7 +167,7 @@ README、CHANGELOG 与 res/raw*/plugin_instruction.md 插件内说明均由 .pyt
 
 ### 相关链接
 
-- AutoJs6 文档: https://docs.autojs6.com
+- AutoJs6 文档: https://supermonster003.github.io/AutoJs6-Documentation
 - Android 安全文件共享: https://developer.android.com/training/secure-file-sharing
 
 

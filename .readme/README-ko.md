@@ -167,7 +167,7 @@ README, CHANGELOG와 res/raw*/plugin_instruction.md의 플러그인 내 설명�
 
 ### 관련 링크
 
-- AutoJs6 문서: https://docs.autojs6.com
+- AutoJs6 문서: https://supermonster003.github.io/AutoJs6-Documentation
 - Android 안전한 파일 공유: https://developer.android.com/training/secure-file-sharing
 
 
