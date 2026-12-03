@@ -62,7 +62,7 @@
   "h3_plugin_interface": "Interfaz del plugin",
   "p_plugin_interface": "El anfitrión (AutoJs6) descubre e invoca el plugin mediante las siguientes identidades, indicadas aquí para desarrolladores de plugins y de anfitriones",
   "p_plugin_scope": "La versión actual aporta al gestor de archivos del anfitrión una acción de menú de solo lectura sobre un único archivo; nunca modifica el archivo original ni enumera directorios. Si el plugin falta o está desactivado, el anfitrión recurre en silencio a su comportamiento predeterminado.",
-  "p_roadmap": "Las capacidades anteriores y los elementos marcados de la Roadmap reflejan lo implementado; el trabajo futuro, como algoritmos que requieren proveedor, verificación por lotes y extensiones del protocolo del host, se registra allí, y los elementos sin marcar no son capacidades actuales",
+  "p_roadmap": "Las capacidades anteriores y los elementos marcados de la Roadmap reflejan lo implementado; los elementos sin marcar, como algoritmos que requieren proveedor, verificación por lotes y extensiones del protocolo del host, no se implementaron",
   "h3_release_history": "Historial de versiones",
   "h5_for_more_release_history": "Historial completo",
   "h3_build": "Compilación",

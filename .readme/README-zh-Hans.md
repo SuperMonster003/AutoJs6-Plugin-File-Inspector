@@ -117,7 +117,7 @@ required host build: 5268
 
 ### Roadmap
 
-已实现能力以上文与 Roadmap 勾选条目为准; 依赖额外 provider 的摘要算法、批量校验与宿主协议扩展等后续计划集中维护在 Roadmap 中, 未勾选条目不代表当前版本已支持.
+已实现能力以上文与 Roadmap 勾选条目为准; 依赖额外 provider 的摘要算法, 批量校验与宿主协议扩展等未勾选条目没有实施.
 
 - [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-File-Inspector/blob/master/ROADMAP.md)
 

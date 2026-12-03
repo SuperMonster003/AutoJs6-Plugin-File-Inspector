@@ -117,7 +117,7 @@ La version actuelle ajoute au gestionnaire de fichiers de l'hôte une action de 
 
 ### Roadmap
 
-Les capacités ci-dessus et les éléments cochés de la Roadmap reflètent l'existant ; les travaux futurs, tels que les algorithmes nécessitant un fournisseur, la vérification par lots et les extensions du protocole hôte, y sont suivis, et les éléments non cochés ne sont pas des capacités actuelles.
+Les capacités ci-dessus et les éléments cochés de la Roadmap reflètent l'existant; les éléments non cochés, tels que les algorithmes nécessitant un fournisseur, la vérification par lots et les extensions du protocole hôte, n'ont pas été implémentés.
 
 - [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-File-Inspector/blob/master/ROADMAP.md)
 

@@ -62,7 +62,7 @@
   "h3_plugin_interface": "插件接口",
   "p_plugin_interface": "宿主 (AutoJs6) 通过以下标识发现并调用插件, 供插件或宿主开发者参考",
   "p_plugin_scope": "当前版本在宿主文件管理器中提供单文件只读溢出菜单动作, 不修改源文件, 也不枚举目录. 插件未安装或被停用时, 宿主自动回退到默认行为, 互不影响.",
-  "p_roadmap": "已实现能力以上文与 Roadmap 勾选条目为准; 依赖额外 provider 的摘要算法、批量校验与宿主协议扩展等后续计划集中维护在 Roadmap 中, 未勾选条目不代表当前版本已支持",
+  "p_roadmap": "已实现能力以上文与 Roadmap 勾选条目为准; 依赖额外 provider 的摘要算法, 批量校验与宿主协议扩展等未勾选条目没有实施",
   "h3_release_history": "版本记录",
   "h5_for_more_release_history": "完整记录",
   "h3_build": "构建",

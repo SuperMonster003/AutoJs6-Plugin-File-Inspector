@@ -117,7 +117,7 @@ required host build: 5268
 
 ### Roadmap
 
-実装済みの機能は上記とRoadmapのチェック済み項目のとおりです. 追加providerを要するダイジェストアルゴリズム, 一括検証, ホストプロトコル拡張などの計画はRoadmapで管理しており, 未チェック項目は現在の機能ではありません.
+実装済みの機能は上記とRoadmapのチェック済み項目のとおりです. 追加providerを要するダイジェストアルゴリズム, 一括検証, ホストプロトコル拡張などの未チェック項目は実装されていません.
 
 - [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-File-Inspector/blob/master/ROADMAP.md)
 

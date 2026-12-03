@@ -117,7 +117,7 @@ La versión actual aporta al gestor de archivos del anfitrión una acción de me
 
 ### Roadmap
 
-Las capacidades anteriores y los elementos marcados de la Roadmap reflejan lo implementado; el trabajo futuro, como algoritmos que requieren proveedor, verificación por lotes y extensiones del protocolo del host, se registra allí, y los elementos sin marcar no son capacidades actuales.
+Las capacidades anteriores y los elementos marcados de la Roadmap reflejan lo implementado; los elementos sin marcar, como algoritmos que requieren proveedor, verificación por lotes y extensiones del protocolo del host, no se implementaron.
 
 - [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-File-Inspector/blob/master/ROADMAP.md)
 

@@ -62,7 +62,7 @@
   "h3_plugin_interface": "Interface du plugin",
   "p_plugin_interface": "L'hôte (AutoJs6) découvre et invoque le plugin via les identités suivantes, fournies pour les développeurs de plugins et d'hôtes",
   "p_plugin_scope": "La version actuelle ajoute au gestionnaire de fichiers de l'hôte une action de menu en lecture seule portant sur un seul fichier ; elle ne modifie jamais le fichier source et n'énumère jamais de répertoires. Si le plugin est absent ou désactivé, l'hôte revient silencieusement à son comportement par défaut.",
-  "p_roadmap": "Les capacités ci-dessus et les éléments cochés de la Roadmap reflètent l'existant ; les travaux futurs, tels que les algorithmes nécessitant un fournisseur, la vérification par lots et les extensions du protocole hôte, y sont suivis, et les éléments non cochés ne sont pas des capacités actuelles",
+  "p_roadmap": "Les capacités ci-dessus et les éléments cochés de la Roadmap reflètent l'existant; les éléments non cochés, tels que les algorithmes nécessitant un fournisseur, la vérification par lots et les extensions du protocole hôte, n'ont pas été implémentés",
   "h3_release_history": "Historique des versions",
   "h5_for_more_release_history": "Historique complet",
   "h3_build": "Compilation",

@@ -117,7 +117,7 @@ The current version contributes a single-file read-only overflow menu action to 
 
 ### Roadmap
 
-The capabilities above and the checked Roadmap items reflect what is implemented; future work such as provider-backed digest algorithms, batch verification, and host protocol extensions is tracked in the Roadmap, and unchecked items are not current capabilities.
+The capabilities above and the checked Roadmap items reflect what is implemented; unchecked items such as provider-backed digest algorithms, batch verification, and host protocol extensions were not implemented.
 
 - [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-File-Inspector/blob/master/ROADMAP.md)
 

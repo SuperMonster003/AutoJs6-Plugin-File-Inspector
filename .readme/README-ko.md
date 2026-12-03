@@ -117,7 +117,7 @@ required host build: 5268
 
 ### Roadmap
 
-구현된 기능은 위 내용과 Roadmap의 체크된 항목이 기준입니다. 추가 provider가 필요한 다이제스트 알고리즘, 일괄 검증, 호스트 프로토콜 확장 등의 계획은 Roadmap에서 관리하며, 체크되지 않은 항목은 현재 기능이 아닙니다.
+구현된 기능은 위 내용과 Roadmap의 체크된 항목이 기준입니다. 추가 provider가 필요한 다이제스트 알고리즘, 일괄 검증, 호스트 프로토콜 확장 등 체크되지 않은 항목은 구현되지 않았습니다.
 
 - [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-File-Inspector/blob/master/ROADMAP.md)
 
